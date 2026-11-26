@@ -98,11 +98,14 @@ Documentation for SQLite built-in functions can be found at https://www.sqlite.o
    "IT Essentials - 2024-3"
    
 2. **Find Courses with Labs on Fridays:**  
-   - Write a query to find all courses that have a lab session scheduled on Friday. Include only the `course_id`, `course_name`, and `lab_time` in the result.  
-   Hint: Use `LIKE`  
+   -SELECT course_id, course_name, lab_time
+    FROM courses
+    WHERE lab_time LIKE 'FRI%' 
    
 3. **Assignments due in 2025:**  
-   - Write a query to list all assignments with a due date in 2025.  
+   - SELECT *
+     FROM assignments
+     WHERE due_date >= '2025-01-01' AND due_date < '2026-01-01'  
    
 4. **Count Assignments by Status:**  
    - Write a query to count the number of assignments for each status (e.g., "Not Started", "In Progress", "Completed").  
