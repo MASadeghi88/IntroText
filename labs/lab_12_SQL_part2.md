@@ -102,7 +102,9 @@ Documentation for SQLite built-in functions can be found at https://www.sqlite.o
    Hint: Use `LIKE`  
    
 3. **Assignments due in 2025:**  
-   - Write a query to list all assignments with a due date in 2025.  
+   - SELECT *
+    FROM assignments
+    WHERE due_date >= '2025-01-01' AND due_date < '2026-01-01'  
    
 4. **Count Assignments by Status:**  
    - Write a query to count the number of assignments for each status (e.g., "Not Started", "In Progress", "Completed").  
